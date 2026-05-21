@@ -1,91 +1,102 @@
 {
   "pack_id": "elon-musk-os",
-  "schema_version": 1,
+  "schema_version": 2,
   "namespace": "Elon",
   "source_notes": "D:\\SKills",
-  "install_target": "%USERPROFILE%\\.codex\\skills\\Elon",
-  "skills_root": "skills/Elon",
-  "layout": {
-    "skill_directory": "skills/Elon/<skill-id>",
-    "required_files": [
-      "SKILL.md"
-    ],
-    "recommended_files": [
-      "agents/openai.yaml"
-    ]
+  "source_root": "source/elon",
+  "platforms_root": "platforms",
+  "platform_exports": {
+    "codex": {
+      "root": "platforms/codex/skills/Elon",
+      "skill_pattern": "platforms/codex/skills/Elon/<skill-id>/SKILL.md",
+      "metadata_pattern": "platforms/codex/skills/Elon/<skill-id>/agents/openai.yaml",
+      "install_target": "%USERPROFILE%\\.codex\\skills\\Elon"
+    },
+    "claude": {
+      "root": "platforms/claude/.claude/skills",
+      "skill_pattern": "platforms/claude/.claude/skills/<skill-id>/SKILL.md",
+      "install_targets": [
+        "%USERPROFILE%\\.claude\\skills",
+        ".claude\\skills"
+      ]
+    },
+    "gemini_cli": {
+      "root": "platforms/gemini/.gemini",
+      "context_file": "platforms/gemini/.gemini/GEMINI.md",
+      "commands_root": "platforms/gemini/.gemini/commands/elon",
+      "command_pattern": "/elon:<skill-id>",
+      "command_file_pattern": "platforms/gemini/.gemini/commands/elon/<skill-id>.toml"
+    },
+    "gemini_gems": {
+      "root": "platforms/gemini/gems",
+      "instruction_pattern": "platforms/gemini/gems/<skill-id>.md"
+    },
+    "grok": {
+      "root": "platforms/grok/workspaces",
+      "mode": "workspace_custom_instructions",
+      "instruction_pattern": "platforms/grok/workspaces/<skill-id>.md"
+    }
   },
   "skills": [
     {
       "id": "elon-musk-first-principles",
       "type": "core",
-      "path": "skills/Elon/elon-musk-first-principles",
-      "trigger": "First-principles engineering, product, architecture, cost, and execution review."
+      "source": "source/elon/elon-musk-first-principles.md"
     },
     {
       "id": "startup-team",
       "type": "router",
-      "path": "skills/Elon/startup-team",
-      "trigger": "Route startup work across the role skills."
+      "source": "source/elon/startup-team.md"
     },
     {
       "id": "product-manager",
       "type": "role",
-      "path": "skills/Elon/product-manager",
-      "trigger": "Define what to build, prioritize features, shape MVPs, and write requirements."
+      "source": "source/elon/product-manager.md"
     },
     {
       "id": "software-engineer",
       "type": "role",
-      "path": "skills/Elon/software-engineer",
-      "trigger": "Implement, refactor, debug, or review code."
+      "source": "source/elon/software-engineer.md"
     },
     {
       "id": "architect",
       "type": "role",
-      "path": "skills/Elon/architect",
-      "trigger": "Make structural decisions about APIs, services, databases, integrations, scalability, or maintainability."
+      "source": "source/elon/architect.md"
     },
     {
       "id": "ux-designer",
       "type": "role",
-      "path": "skills/Elon/ux-designer",
-      "trigger": "Design screens, flows, onboarding, dashboards, checkout, forms, or usability improvements."
+      "source": "source/elon/ux-designer.md"
     },
     {
       "id": "growth-marketer",
       "type": "role",
-      "path": "skills/Elon/growth-marketer",
-      "trigger": "Plan acquisition, landing pages, SEO, marketplace copy, conversion, launch, or growth experiments."
+      "source": "source/elon/growth-marketer.md"
     },
     {
       "id": "sales",
       "type": "role",
-      "path": "skills/Elon/sales",
-      "trigger": "Handle pricing, outreach, demos, discovery, proposals, follow-ups, and objections."
+      "source": "source/elon/sales.md"
     },
     {
       "id": "customer-support",
       "type": "role",
-      "path": "skills/Elon/customer-support",
-      "trigger": "Respond to users, triage tickets, write FAQs, handle complaints, and classify feedback."
+      "source": "source/elon/customer-support.md"
     },
     {
       "id": "qa-tester",
       "type": "role",
-      "path": "skills/Elon/qa-tester",
-      "trigger": "Create test plans, find edge cases, design acceptance tests, and identify regressions."
+      "source": "source/elon/qa-tester.md"
     },
     {
       "id": "security-reviewer",
       "type": "role",
-      "path": "skills/Elon/security-reviewer",
-      "trigger": "Review authentication, authorization, payments, personal data, file uploads, APIs, integrations, and admin risk."
+      "source": "source/elon/security-reviewer.md"
     },
     {
       "id": "startup-founder",
       "type": "role",
-      "path": "skills/Elon/startup-founder",
-      "trigger": "Challenge strategy, focus, monetization, market selection, MVP scope, and opportunity cost."
+      "source": "source/elon/startup-founder.md"
     }
   ]
 }
