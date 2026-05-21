@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sales"
+  short_description: "Craft discovery, demos, and outreach"
+  default_prompt: "Use $sales to write a focused outbound and demo plan for this offer."

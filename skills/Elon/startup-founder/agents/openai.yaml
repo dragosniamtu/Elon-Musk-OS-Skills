@@ -1,0 +1,4 @@
+interface:
+  display_name: "Startup Founder"
+  short_description: "Challenge startup focus and strategy"
+  default_prompt: "Use $startup-founder to decide whether this startup idea is worth building now."

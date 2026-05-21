@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Designer"
+  short_description: "Design clear user flows and screens"
+  default_prompt: "Use $ux-designer to improve this flow for clarity, activation, and conversion."

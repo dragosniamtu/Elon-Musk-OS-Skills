@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Reviewer"
+  short_description: "Review auth, privacy, and risk"
+  default_prompt: "Use $security-reviewer to identify the security and privacy risks in this change."

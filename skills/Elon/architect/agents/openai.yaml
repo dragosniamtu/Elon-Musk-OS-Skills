@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architect"
+  short_description: "Design simple scalable systems"
+  default_prompt: "Use $architect to review this system design and choose the simplest durable architecture."

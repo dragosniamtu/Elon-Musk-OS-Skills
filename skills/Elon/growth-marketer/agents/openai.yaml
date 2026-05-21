@@ -1,0 +1,4 @@
+interface:
+  display_name: "Growth Marketer"
+  short_description: "Plan launch and acquisition work"
+  default_prompt: "Use $growth-marketer to design a practical acquisition experiment for this product."

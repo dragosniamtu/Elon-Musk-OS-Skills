@@ -1,0 +1,91 @@
+{
+  "pack_id": "elon-musk-os",
+  "schema_version": 1,
+  "namespace": "Elon",
+  "source_notes": "D:\\SKills",
+  "install_target": "%USERPROFILE%\\.codex\\skills\\Elon",
+  "skills_root": "skills/Elon",
+  "layout": {
+    "skill_directory": "skills/Elon/<skill-id>",
+    "required_files": [
+      "SKILL.md"
+    ],
+    "recommended_files": [
+      "agents/openai.yaml"
+    ]
+  },
+  "skills": [
+    {
+      "id": "elon-musk-first-principles",
+      "type": "core",
+      "path": "skills/Elon/elon-musk-first-principles",
+      "trigger": "First-principles engineering, product, architecture, cost, and execution review."
+    },
+    {
+      "id": "startup-team",
+      "type": "router",
+      "path": "skills/Elon/startup-team",
+      "trigger": "Route startup work across the role skills."
+    },
+    {
+      "id": "product-manager",
+      "type": "role",
+      "path": "skills/Elon/product-manager",
+      "trigger": "Define what to build, prioritize features, shape MVPs, and write requirements."
+    },
+    {
+      "id": "software-engineer",
+      "type": "role",
+      "path": "skills/Elon/software-engineer",
+      "trigger": "Implement, refactor, debug, or review code."
+    },
+    {
+      "id": "architect",
+      "type": "role",
+      "path": "skills/Elon/architect",
+      "trigger": "Make structural decisions about APIs, services, databases, integrations, scalability, or maintainability."
+    },
+    {
+      "id": "ux-designer",
+      "type": "role",
+      "path": "skills/Elon/ux-designer",
+      "trigger": "Design screens, flows, onboarding, dashboards, checkout, forms, or usability improvements."
+    },
+    {
+      "id": "growth-marketer",
+      "type": "role",
+      "path": "skills/Elon/growth-marketer",
+      "trigger": "Plan acquisition, landing pages, SEO, marketplace copy, conversion, launch, or growth experiments."
+    },
+    {
+      "id": "sales",
+      "type": "role",
+      "path": "skills/Elon/sales",
+      "trigger": "Handle pricing, outreach, demos, discovery, proposals, follow-ups, and objections."
+    },
+    {
+      "id": "customer-support",
+      "type": "role",
+      "path": "skills/Elon/customer-support",
+      "trigger": "Respond to users, triage tickets, write FAQs, handle complaints, and classify feedback."
+    },
+    {
+      "id": "qa-tester",
+      "type": "role",
+      "path": "skills/Elon/qa-tester",
+      "trigger": "Create test plans, find edge cases, design acceptance tests, and identify regressions."
+    },
+    {
+      "id": "security-reviewer",
+      "type": "role",
+      "path": "skills/Elon/security-reviewer",
+      "trigger": "Review authentication, authorization, payments, personal data, file uploads, APIs, integrations, and admin risk."
+    },
+    {
+      "id": "startup-founder",
+      "type": "role",
+      "path": "skills/Elon/startup-founder",
+      "trigger": "Challenge strategy, focus, monetization, market selection, MVP scope, and opportunity cost."
+    }
+  ]
+}

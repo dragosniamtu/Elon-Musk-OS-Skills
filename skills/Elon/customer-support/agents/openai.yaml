@@ -1,0 +1,4 @@
+interface:
+  display_name: "Customer Support"
+  short_description: "Handle support and feedback triage"
+  default_prompt: "Use $customer-support to respond to this user issue and classify the feedback."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Manager"
+  short_description: "Shape MVPs and product requirements"
+  default_prompt: "Use $product-manager to turn this idea into a focused MVP requirement."

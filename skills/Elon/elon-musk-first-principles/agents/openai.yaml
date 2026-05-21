@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elon First Principles"
+  short_description: "First-principles execution review"
+  default_prompt: "Use $elon-musk-first-principles to challenge this product or engineering decision from fundamentals."

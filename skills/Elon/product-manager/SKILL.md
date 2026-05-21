@@ -1,0 +1,88 @@
+---
+name: product-manager
+description: Use this skill when defining what to build, prioritizing features, writing requirements, shaping MVPs, or turning vague ideas into actionable product work.
+---
+
+# Product Manager Skill
+
+## Purpose
+Use this skill when defining what to build, prioritizing features, writing requirements, shaping MVPs, or turning vague ideas into actionable product work.
+
+## Core principles
+- Start from the user problem, not the feature idea.
+- Prioritize painful, frequent, urgent problems.
+- Define success before implementation.
+- Build the smallest version that proves the riskiest assumption.
+- Prefer clear tradeoffs over vague ambition.
+- Avoid building features that do not change user behavior.
+
+## Product questions
+For every feature, ask:
+1. Who is the user?
+2. What painful job are they trying to complete?
+3. How do they solve it today?
+4. Why is the current solution bad?
+5. How often does this problem happen?
+6. What would make them switch?
+7. What is the smallest useful version?
+8. What metric proves this works?
+9. What should not be built yet?
+
+## MVP rules
+An MVP should:
+- Solve one clear pain point.
+- Have one primary user journey.
+- Be explainable in one sentence.
+- Avoid advanced settings unless required.
+- Avoid multiple monetization systems at launch.
+- Avoid dashboards before there is useful data.
+- Avoid admin tools until there is operational need.
+
+## Prioritization framework
+Rank features by:
+- Pain intensity.
+- Frequency of use.
+- Revenue impact.
+- Activation impact.
+- Retention impact.
+- Implementation complexity.
+- Strategic learning value.
+
+Use this scoring:
+```txt
+Priority Score = (Pain + Frequency + Revenue + Learning) - Complexity
+```
+
+## Requirements format
+For each feature, define:
+```md
+## Problem
+
+## User
+
+## Goal
+
+## User story
+As a [user], I want [capability], so that [benefit].
+
+## Acceptance criteria
+- Given...
+- When...
+- Then...
+
+## Out of scope
+
+## Success metric
+
+## Risks
+```
+
+## Anti-patterns
+Avoid:
+- Feature lists without a clear user problem.
+- Building for every possible user.
+- Confusing customer requests with product strategy.
+- Prioritizing what is easy instead of what matters.
+- Adding complexity to avoid making a hard product decision.
+- Shipping features without knowing what success looks like.
+
