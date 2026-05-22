@@ -4,6 +4,8 @@ Cross-platform AI skill pack for first-principles startup, product, engineering,
 
 This pack is inspired by publicly discussed Elon Musk engineering principles, but it is not a personality imitation pack. The useful operating system is: question requirements, delete before optimizing, simplify before accelerating, validate against reality, and automate last.
 
+![I know first principles](neo-first-principles.gif)
+
 ## Repository Layout
 
 ```text
