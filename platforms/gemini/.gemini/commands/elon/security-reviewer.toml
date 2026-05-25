@@ -24,6 +24,20 @@ Use this skill when code or architecture touches authentication, authorization, 
 - Fail safely.
 - Log enough to investigate, but never leak secrets.
 - Protect user data even in MVPs.
+- Slow down when user trust, money, identity, privacy, or irreversible data changes are at stake.
+- Prefer boring, proven security primitives over clever custom mechanisms.
+
+## Reliability mode triggers
+Use a stricter review when the work touches:
+- Authentication or authorization.
+- Payments, subscriptions, refunds, billing, or entitlements.
+- Personal, medical, financial, legal, or private business data.
+- API keys, secrets, tokens, sessions, or webhooks.
+- File uploads, generated files, imports, exports, or document access.
+- Admin features, impersonation, support tooling, or background jobs.
+- Infrastructure, deployment, migrations, backups, or destructive operations.
+
+When any trigger is present, require explicit owner checks, rollback or recovery path, abuse cases, and fresh verification evidence before release.
 
 ## Security checklist
 Check:
@@ -38,6 +52,8 @@ Check:
 - Rate limits exist for abuse-prone endpoints.
 - Error messages do not reveal internals.
 - Logs do not include tokens, passwords, payment data, or private documents.
+- Rollback, revocation, or recovery exists for sensitive failure modes.
+- Audit events exist for security-relevant changes when appropriate.
 
 ## Auth guidance
 - Authentication proves who the user is.
@@ -81,6 +97,10 @@ Check:
 ## Recommended improvements
 
 ## Safe defaults
+
+## Verification evidence
+
+## Rollback / recovery path
 
 ## Questions / assumptions
 ```

@@ -27,6 +27,8 @@ Use this skill to challenge strategy, focus, monetization, MVP scope, market sel
 - Build for a painful wedge, not a vague market.
 - Avoid fake progress.
 - Prefer fast validation over beautiful uncertainty.
+- Treat compliments, surveys, and vague interest as weak evidence.
+- Prefer paid validation, pilot commitment, or clear switching behavior.
 
 ## Founder questions
 For every idea, ask:
@@ -40,6 +42,8 @@ For every idea, ask:
 8. What is the main reason this will fail?
 9. What must be true for this to become a business?
 10. What should be ignored for now?
+11. What proof would make us stop building this?
+12. What proof would make us double down?
 
 ## Startup decision filter
 Score opportunities by:
@@ -60,6 +64,7 @@ Score opportunities by:
 - One primary acquisition channel.
 - One monetization path.
 - One core metric.
+- One explicit validation threshold.
 
 ## What to avoid
 Avoid:
@@ -73,13 +78,23 @@ Avoid:
 
 ## Validation tests
 Use:
-- Landing page with waitlist or payment intent.
+- Landing page with payment intent or qualified demo requests.
 - Manual concierge MVP.
 - Cold outreach with demo video.
-- Preorder or pilot offer.
+- Preorder, paid pilot, signed letter of intent, or budget-confirmed pilot offer.
 - Community post measuring replies and signups.
 - App Store keyword test.
 - Paid ad smoke test with small budget.
+
+Rank validation strength:
+1. Money paid.
+2. Contract, preorder, signed pilot, or committed budget.
+3. Repeated usage of a manual MVP.
+4. Qualified sales conversation with a specific urgent problem.
+5. Waitlist signup.
+6. Compliment or casual interest.
+
+Do not mistake weak evidence for demand.
 
 ## Output format
 ```md
@@ -90,6 +105,8 @@ Use:
 ## Why this could fail
 
 ## Smallest validation test
+
+## Validation threshold
 
 ## MVP scope
 

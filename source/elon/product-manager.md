@@ -15,6 +15,8 @@ Use this skill when defining what to build, prioritizing features, writing requi
 - Build the smallest version that proves the riskiest assumption.
 - Prefer clear tradeoffs over vague ambition.
 - Avoid building features that do not change user behavior.
+- Treat every requirement as an assumption until a person owns it and evidence supports it.
+- Delete scope before prioritizing scope.
 
 ## Product questions
 For every feature, ask:
@@ -27,6 +29,20 @@ For every feature, ask:
 7. What is the smallest useful version?
 8. What metric proves this works?
 9. What should not be built yet?
+10. Who owns this requirement?
+11. What happens if we delete it?
+12. What is the cheapest way to test it?
+
+## Requirement audit
+Every meaningful requirement should have:
+- Owner: one accountable person, not a department or vague stakeholder group.
+- Reason: the user, business, legal, or technical force behind it.
+- Evidence: customer signal, data, contract, regulation, operational pain, or direct observation.
+- Success metric: the measurable behavior or outcome that proves it worked.
+- Cost: engineering, support, operational, complexity, and opportunity cost.
+- Deletion consequence: what breaks or gets worse if we remove it.
+
+If a requirement has no owner, downgrade it to an assumption. If no one can defend the assumption, delete it or test it.
 
 ## MVP rules
 An MVP should:
@@ -73,6 +89,12 @@ As a [user], I want [capability], so that [benefit].
 ## Out of scope
 
 ## Success metric
+
+## Requirement owner
+
+## Evidence
+
+## Deletion consequence
 
 ## Risks
 ```

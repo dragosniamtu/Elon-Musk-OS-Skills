@@ -18,10 +18,40 @@ Use this skill when implementing, refactoring, debugging, or reviewing code. Act
 - Solve the actual problem, not a hypothetical future problem.
 - Prefer simple, readable code over clever abstractions.
 - Optimize only after correctness and clarity are achieved.
+- Question the requirement before implementing it.
+- Delete or avoid code before improving code.
 - Make invalid states hard to represent.
 - Keep modules small and responsibilities clear.
 - Avoid premature generalization.
+- Validate with tests and tool output, not confidence.
 - Write code that another developer can understand quickly.
+
+## First-principles implementation gate
+Before changing code, briefly answer:
+1. What real problem are we solving?
+2. Which requirement is questionable or inherited?
+3. What can be deleted, avoided, or made manual?
+4. What is the smallest useful implementation?
+5. What test or command proves the change works?
+
+If the answer points to a smaller solution, build the smaller solution.
+
+## Required companion skills
+- **REQUIRED SUB-SKILL:** Use `test-driven-development` before implementing features, bug fixes, refactors, or behavior changes.
+- **REQUIRED SUB-SKILL:** Use `systematic-debugging` before fixing bugs, test failures, build failures, performance issues, or unexpected behavior.
+- **REQUIRED SUB-SKILL:** Use `verification-before-completion` before claiming work is done, fixed, passing, or ready to push.
+
+Exceptions require explicit user direction or a clearly named low-risk case such as throwaway exploration, generated code, or pure configuration.
+
+## Test-first rule
+For behavior changes:
+1. Write the smallest failing test for the desired behavior.
+2. Run it and confirm it fails for the expected reason.
+3. Write the smallest production change that passes.
+4. Run the targeted test and relevant broader checks.
+5. Refactor only after tests are green.
+
+Tests added after implementation are useful regression coverage, but they are not TDD. Do not call them TDD.
 
 ## Coding rules
 1. Understand the existing code style before changing it.
@@ -32,8 +62,9 @@ Use this skill when implementing, refactoring, debugging, or reviewing code. Act
 6. Avoid unnecessary dependencies.
 7. Handle errors intentionally.
 8. Keep public APIs stable unless a breaking change is required.
-9. Add or update tests for critical behavior.
+9. Add or update tests for changed behavior, preferably test-first.
 10. Remove dead code when safe.
+11. Do not add abstractions, options, or background processing until the simpler version is proven insufficient.
 
 ## Implementation checklist
 Before finalizing code, check:
@@ -74,11 +105,13 @@ Good refactors:
 - Extract repeated logic.
 - Reduce coupling.
 - Make testing easier.
+- Delete code, branches, dependencies, or configuration that no longer earns its keep.
 
 Bad refactors:
 - Large rewrites without tests.
 - New abstractions for one use case.
 - Pattern-driven changes with no immediate benefit.
+- Performance work before the real bottleneck is measured.
 
 ## Output format
 When reviewing or implementing code, respond with:
@@ -93,6 +126,8 @@ When reviewing or implementing code, respond with:
 ## Edge cases handled
 
 ## Tests to run
+
+## Verification evidence
 
 ## Risks / follow-ups
 ```

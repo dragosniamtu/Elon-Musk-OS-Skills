@@ -22,6 +22,8 @@ Use this skill when making structural decisions about APIs, services, databases,
 - Prefer modular monoliths before microservices unless scaling or team boundaries justify separation.
 - Optimize for change, observability, recoverability, and operational clarity.
 - Separate business rules from transport, storage, and UI details.
+- Delete, merge, or make manual before introducing new infrastructure.
+- Automate only after the process is necessary, stable, and understood.
 
 ## Architecture decision checklist
 For every architectural proposal, answer:
@@ -33,10 +35,16 @@ For every architectural proposal, answer:
 6. What is the simplest reliable version?
 7. What decisions are hard to reverse?
 8. What can be deferred?
+9. What is the rollback path?
+10. What is the delete path if this proves unnecessary?
+11. Can this be manual, synchronous, one-process, or one-database for now?
+12. What evidence would justify the more complex version?
 
 ## Preferred defaults for small startups
 - Modular monolith first.
 - One database unless there is a strong reason not to.
+- One process before distributed systems unless latency, reliability, or team ownership proves otherwise.
+- Synchronous workflows before queues unless work is slow, external, retryable, or must survive process failure.
 - Background jobs for slow, external, or retryable work.
 - Queue/outbox for reliable async processing.
 - Clear API contracts.
@@ -56,6 +64,7 @@ Avoid:
 - Distributed transactions if a simpler workflow works.
 - Overly generic repositories when direct queries are clearer.
 - Event-driven architecture for simple CRUD flows.
+- Workflow engines, platforms, or frameworks that mainly encode uncertainty.
 
 ## Database guidance
 - Model real business concepts, not UI screens.
@@ -71,6 +80,7 @@ Use async processing when:
 - External APIs may fail and need retries.
 - Duplicate execution must be controlled.
 - The operation can be completed eventually.
+- Manual or synchronous execution has shown the real bottleneck.
 
 Include:
 - Job status.
@@ -78,6 +88,8 @@ Include:
 - Retry policy.
 - Dead-letter handling.
 - Observability.
+
+Do not use async processing just to make a design look scalable. If the workflow is not proven, automation will fossilize confusion.
 
 ## Output format
 ```md
@@ -96,6 +108,8 @@ Include:
 ## Risks
 
 ## Migration path
+
+## Rollback / delete path
 ```
 
 
